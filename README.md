@@ -81,6 +81,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0097-interleaving-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0115-distinct-subsequences) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Simulation
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
@@ -455,6 +457,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
 ## Design
 |  |
 | ------- |
@@ -492,4 +495,5 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
+| [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
 <!---LeetCode Topics End-->
