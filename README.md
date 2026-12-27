@@ -80,6 +80,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0093-restore-ip-addresses) |
 | [0097-interleaving-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0097-interleaving-string) |
 | [0115-distinct-subsequences](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0115-distinct-subsequences) |
+| [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Simulation
@@ -117,6 +118,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0073-set-matrix-zeroes](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0073-set-matrix-zeroes) |
 | [0105-construct-binary-tree-from-preorder-and-inorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0105-construct-binary-tree-from-preorder-and-inorder-traversal) |
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
+| [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
@@ -380,6 +382,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0093-restore-ip-addresses](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0093-restore-ip-addresses) |
 | [0095-unique-binary-search-trees-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0113-path-sum-ii) |
+| [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 ## Stack
 |  |
 | ------- |
@@ -451,6 +454,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0112-path-sum](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0112-path-sum) |
 | [0116-populating-next-right-pointers-in-each-node](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0116-populating-next-right-pointers-in-each-node) |
 | [0117-populating-next-right-pointers-in-each-node-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0117-populating-next-right-pointers-in-each-node-ii) |
+| [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 ## Design
 |  |
 | ------- |
@@ -484,4 +488,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0124-binary-tree-maximum-path-sum](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
+## Bidirectional Search
+|  |
+| ------- |
+| [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 <!---LeetCode Topics End-->
