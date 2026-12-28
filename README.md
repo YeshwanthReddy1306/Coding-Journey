@@ -83,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0125-valid-palindrome](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0125-valid-palindrome) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 | [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
+| [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Simulation
@@ -251,6 +252,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0123-best-time-to-buy-and-sell-stock-iii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0123-best-time-to-buy-and-sell-stock-iii) |
 | [0124-binary-tree-maximum-path-sum](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
+| [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 | [0799-champagne-tower](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0799-champagne-tower) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -394,6 +396,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0095-unique-binary-search-trees-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0095-unique-binary-search-trees-ii) |
 | [0113-path-sum-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
+| [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 ## Stack
 |  |
 | ------- |
