@@ -191,6 +191,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0128-longest-consecutive-sequence](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0128-longest-consecutive-sequence) |
 | [0130-surrounded-regions](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0130-surrounded-regions) |
 | [0134-gas-station](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0135-candy) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
@@ -266,6 +267,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0055-jump-game](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0055-jump-game) |
 | [0122-best-time-to-buy-and-sell-stock-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0122-best-time-to-buy-and-sell-stock-ii) |
 | [0134-gas-station](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0134-gas-station) |
+| [0135-candy](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0135-candy) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
