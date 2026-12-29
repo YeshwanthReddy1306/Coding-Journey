@@ -86,6 +86,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0127-word-ladder](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0127-word-ladder) |
 | [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Simulation
@@ -131,6 +132,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0133-clone-graph](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0133-clone-graph) |
 | [0138-copy-list-with-random-pointer](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0138-copy-list-with-random-pointer) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
@@ -201,6 +203,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0136-single-number](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0136-single-number) |
 | [0137-single-number-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0137-single-number-ii) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
@@ -266,6 +269,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0124-binary-tree-maximum-path-sum](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0124-binary-tree-maximum-path-sum) |
 | [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [0799-champagne-tower](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0799-champagne-tower) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3751-total-waviness-of-numbers-in-range-i) |
@@ -413,6 +417,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0113-path-sum-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0113-path-sum-ii) |
 | [0126-word-ladder-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0126-word-ladder-ii) |
 | [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 ## Stack
 |  |
 | ------- |
@@ -455,6 +460,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0070-climbing-stairs](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0070-climbing-stairs) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 ## Monotonic Stack
 |  |
 | ------- |
@@ -541,6 +547,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
+| [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 ## Brute-Force Search
 |  |
 | ------- |
