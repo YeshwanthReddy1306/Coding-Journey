@@ -47,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0143-reorder-list) |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0432-all-oone-data-structure](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0460-lfu-cache) |
 ## Recursion
@@ -249,6 +250,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0141-linked-list-cycle](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0142-linked-list-cycle-ii) |
 | [0143-reorder-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0143-reorder-list) |
+| [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
@@ -318,6 +320,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0106-construct-binary-tree-from-inorder-and-postorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0106-construct-binary-tree-from-inorder-and-postorder-traversal) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0109-convert-sorted-list-to-binary-search-tree](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0109-convert-sorted-list-to-binary-search-tree) |
+| [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0190-reverse-bits](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0190-reverse-bits) |
 ## Tree
 |  |
@@ -411,6 +414,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0075-sort-colors) |
 | [0088-merge-sorted-array](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0088-merge-sorted-array) |
 | [0147-insertion-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0147-insertion-sort-list) |
+| [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0645-set-mismatch](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0645-set-mismatch) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2144-minimum-cost-of-buying-candies-with-discount](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/2144-minimum-cost-of-buying-candies-with-discount) |
@@ -579,4 +583,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0141-linked-list-cycle](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0141-linked-list-cycle) |
 | [0142-linked-list-cycle-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0142-linked-list-cycle-ii) |
+## Merge Sort
+|  |
+| ------- |
+| [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 <!---LeetCode Topics End-->
