@@ -464,6 +464,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0144-binary-tree-preorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0144-binary-tree-preorder-traversal) |
 | [0145-binary-tree-postorder-traversal](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0145-binary-tree-postorder-traversal) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0155-min-stack](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0155-min-stack) |
 | [0636-exclusive-time-of-functions](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0636-exclusive-time-of-functions) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1441-build-an-array-with-stack-operations](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1441-build-an-array-with-stack-operations) |
@@ -536,6 +537,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
+| [0155-min-stack](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0155-min-stack) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0432-all-oone-data-structure](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0432-all-oone-data-structure) |
