@@ -217,6 +217,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [0149-max-points-on-a-line](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0149-max-points-on-a-line) |
 | [0150-evaluate-reverse-polish-notation](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0150-evaluate-reverse-polish-notation) |
+| [0152-maximum-product-subarray](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0152-maximum-product-subarray) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
@@ -287,6 +288,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0131-palindrome-partitioning](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0131-palindrome-partitioning) |
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
+| [0152-maximum-product-subarray](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0152-maximum-product-subarray) |
 | [0799-champagne-tower](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0799-champagne-tower) |
 | [2267-check-if-there-is-a-valid-parentheses-string-path](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/2267-check-if-there-is-a-valid-parentheses-string-path) |
 | [3751-total-waviness-of-numbers-in-range-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3751-total-waviness-of-numbers-in-range-i) |
