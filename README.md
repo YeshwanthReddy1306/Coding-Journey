@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0147-insertion-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0147-insertion-sort-list) |
 | [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
+| [0160-intersection-of-two-linked-lists](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0432-all-oone-data-structure](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0432-all-oone-data-structure) |
 | [0460-lfu-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0460-lfu-cache) |
 ## Recursion
@@ -145,6 +146,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0142-linked-list-cycle-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0142-linked-list-cycle-ii) |
 | [0146-lru-cache](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0146-lru-cache) |
 | [0149-max-points-on-a-line](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0149-max-points-on-a-line) |
+| [0160-intersection-of-two-linked-lists](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [0380-insert-delete-getrandom-o1](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0380-insert-delete-getrandom-o1) |
 | [0381-insert-delete-getrandom-o1-duplicates-allowed](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0381-insert-delete-getrandom-o1-duplicates-allowed) |
 | [0432-all-oone-data-structure](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0432-all-oone-data-structure) |
@@ -256,6 +258,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0143-reorder-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0143-reorder-list) |
 | [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0151-reverse-words-in-a-string) |
+| [0160-intersection-of-two-linked-lists](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0160-intersection-of-two-linked-lists) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 ## Dynamic Programming
