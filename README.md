@@ -96,6 +96,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0139-word-break](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0139-word-break) |
 | [0140-word-break-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0140-word-break-ii) |
 | [0151-reverse-words-in-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0151-reverse-words-in-a-string) |
+| [0165-compare-version-numbers](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0165-compare-version-numbers) |
 | [1111-maximum-nesting-depth-of-two-valid-parentheses-strings](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1111-maximum-nesting-depth-of-two-valid-parentheses-strings) |
 | [1807-evaluate-the-bracket-pairs-of-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/1807-evaluate-the-bracket-pairs-of-a-string) |
 ## Simulation
@@ -262,6 +263,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0148-sort-list](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0148-sort-list) |
 | [0151-reverse-words-in-a-string](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0151-reverse-words-in-a-string) |
 | [0160-intersection-of-two-linked-lists](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0160-intersection-of-two-linked-lists) |
+| [0165-compare-version-numbers](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/0165-compare-version-numbers) |
 | [3633-earliest-finish-time-for-land-and-water-rides-i](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3633-earliest-finish-time-for-land-and-water-rides-i) |
 | [3635-earliest-finish-time-for-land-and-water-rides-ii](https://github.com/YeshwanthReddy1306/Coding-Journey/tree/master/3635-earliest-finish-time-for-land-and-water-rides-ii) |
 ## Dynamic Programming
